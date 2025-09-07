@@ -1,0 +1,6 @@
+torch>=2.1
+numpy>=1.24
+pillow>=10.3
+tqdm>=4.66
+matplotlib>=3.7
+trimesh>=4.4
